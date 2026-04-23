@@ -1,0 +1,14 @@
+name: social-connect-backend
+runtime: node
+build:
+  cmd: npm install
+env:
+  - key: MONGODB_URI
+    scope: "*"
+  - key: JWT_SECRET
+    scope: "*"
+  - key: FRONTEND_URL
+    scope: "*"
+services:
+  - type: mongodb
+    name: mongodb

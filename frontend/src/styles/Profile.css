@@ -1,0 +1,141 @@
+.profile-container {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  max-width: 800px;
+  margin: 0 auto;
+  width: 100%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.profile-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 2rem;
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.profile-avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid white;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.profile-info h1 {
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+}
+
+.bio {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.stats {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.stats span {
+  display: flex;
+  flex-direction: column;
+}
+
+.stats span strong {
+  font-size: 1.5rem;
+  display: block;
+}
+
+.follow-btn {
+  padding: 0.8rem 1.5rem;
+  background: white;
+  color: #667eea;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.follow-btn:hover {
+  background: #f0f0f0;
+}
+
+.follow-btn.following {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 2px solid white;
+}
+
+.follow-btn.following:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.profile-posts {
+  padding: 2rem;
+}
+
+.profile-posts h2 {
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.no-posts {
+  text-align: center;
+  color: #999;
+  padding: 2rem;
+}
+
+.post {
+  padding: 1rem;
+  border-bottom: 1px solid #f0f0f0;
+  transition: background 0.3s;
+}
+
+.post:hover {
+  background: #f9f9f9;
+}
+
+.post p {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+  color: #333;
+}
+
+.post small {
+  color: #999;
+  font-size: 0.85rem;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 2rem;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .profile-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-avatar {
+    margin: 0 auto;
+  }
+
+  .stats {
+    justify-content: center;
+  }
+}
